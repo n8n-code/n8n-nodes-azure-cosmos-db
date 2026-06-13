@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureCosmosDb",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-cosmos-db"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-cosmos-db?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
